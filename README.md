@@ -7,6 +7,7 @@
 - `tracks/`　工程与成品（大文件走 Release，不进 Git）
 - `patches/`　合成器预设与信号链说明
 - `notes/`　听感对比记录：改了什么、听起来差在哪
+- `tools/`　小工具（`chord-atelier/`：和弦编排网页，双击 `index.html` 即用）
 
 ## 约定
 
