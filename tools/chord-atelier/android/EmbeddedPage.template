@@ -1,0 +1,17 @@
+package com.yokishouse.chordatelier;
+
+import java.io.*;
+import java.nio.charset.StandardCharsets;
+import java.util.Base64;
+import java.util.zip.GZIPInputStream;
+
+public final class EmbeddedPage {
+  private static final String DATA = "BASE64_PAGE";
+  public static String read() throws IOException {
+    try(InputStream input=new GZIPInputStream(new ByteArrayInputStream(Base64.getDecoder().decode(DATA))); ByteArrayOutputStream output=new ByteArrayOutputStream()) {
+      byte[] bytes=new byte[16384]; int length;
+      while((length=input.read(bytes))!=-1)output.write(bytes,0,length);
+      return new String(output.toByteArray(),StandardCharsets.UTF_8);
+    }
+  }
+}

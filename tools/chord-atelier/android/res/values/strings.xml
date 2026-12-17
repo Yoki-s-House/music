@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">编曲工坊</string>
+    <color name="icon_background">#174e43</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#f3f5f1</item>
+        <item name="android:navigationBarColor">#f3f5f1</item>
+        <item name="android:windowBackground">#f3f5f1</item>
+        <item name="android:colorAccent">#215c4d</item>
+    </style>
+</resources>

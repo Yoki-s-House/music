@@ -1,0 +1,4 @@
+build/
+signing/
+*.p12
+*.apk
